@@ -165,20 +165,19 @@
 </g>
 <polyline points="58.7,300.98 58.7,240.655" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 <text x="58.7" y="228.907" text-anchor="middle" font-size="6.7" font-weight="400">UP</text>
-<text x="120.93" y="117.465" text-anchor="middle" font-size="8.5" font-weight="400">Kitchen</text>
+<text x="120.93" y="117.465" text-anchor="middle" font-size="8.5" font-weight="400">Kitchen / Dining</text>
 <text x="134.265" y="69.5225" text-anchor="middle" font-size="7.5" font-weight="400">Back entry</text>
 <text x="128.55" y="287.01" text-anchor="middle" font-size="8.5" font-weight="400">Living room</text>
 <text x="145.06" y="205.095" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom</text>
-<text x="163.157" y="106.352" text-anchor="middle" font-size="8.5" font-weight="400">Dining</text>
-<text x="33.3" y="153.977" text-anchor="middle" font-size="7.5" font-weight="400">New</text>
-<text x="33.3" y="162.55" text-anchor="middle" font-size="7.5" font-weight="400">bath</text>
-<polyline points="37.745,164.138 41.8725,164.138 77.115,157.47" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
+<text x="25.9975" y="135.88" text-anchor="middle" font-size="7.5" font-weight="400">New</text>
+<text x="25.9975" y="144.453" text-anchor="middle" font-size="7.5" font-weight="400">bath</text>
+<polyline points="27.9025,147.945 41.555,147.945 77.115,157.47" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 <text x="153.315" y="168.265" text-anchor="middle" font-size="7.45" font-weight="400">New 2×4 wall</text>
 <polyline points="128.55,173.028 123.153,173.028 117.12,167.63" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 <text x="22.8225" y="228.273" text-anchor="middle" font-size="7.4" font-weight="400">Walk-up</text>
 <text x="22.8225" y="236.845" text-anchor="middle" font-size="7.4" font-weight="400">to 2nd</text>
 <text x="22.8225" y="245.418" text-anchor="middle" font-size="7.4" font-weight="400">floor</text>
-<polyline points="21.87,249.228 38.6975,249.228 53.62,267.96" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
+<polyline points="21.87,249.228 38.6975,249.228 53.62,252.403" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 <text x="75.21" y="380.355" text-anchor="start" font-size="8" font-weight="400">Shared entry</text>
 <polyline points="71.7175,379.085 64.0975,379.085 58.7,365.433" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 </g>

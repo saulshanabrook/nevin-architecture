@@ -1,62 +1,75 @@
-# Workstream Chat Stream — `nevin`
+# Inbox Workstream Transcript (`nevin`)
 
-Complete chronological export of the Plannotator Inbox workstream thread (`msg_01M9BKMDE3QNG766JHDFQ5X8BE`) covering scoping, architectural layout design, verification, independent visual review, and handoff.
+Exported via `workstream-thread history msg_01M9BKMDE3QNG766JHDFQ5X8BE --markdown` and sanitized to replace local filesystem paths with repository-relative paths for public review.
 
-> **Note:** Local absolute paths were converted to repository-relative paths for GitHub. Private scratch paths were redacted.
+Thread: `msg_01M9BKMDE3QNG766JHDFQ5X8BE`
 
-- **Messages exported:** 22
-- **Time span (UTC):** `2026-12-08T19:56:02.371Z` to `2026-12-08T20:21:42.397Z`
+## Message 13885
 
----
+- Message ID: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
+- Recorded: ` 2026-12-08T19:56:02.371Z `
+- Author: ` agent `
 
-## 1. Workstream Launcher — 2026-12-08T19:56:02.371Z
-
-*`msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: all
 
 Workstream created. The team is waiting for a task.
+```
 
----
+## Message 13888
 
-## 2. Person (via Workstream Task) — 2026-12-08T19:56:02.648Z
+- Message ID: ` msg_01M9BKMDPRQYTJK6X4QNJVD1TT `
+- Recorded: ` 2026-12-08T19:56:02.648Z `
+- Author: ` agent `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BKMDPRQYTJK6X4QNJVD1TT` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: agy
 
 look at pdf. Install any neccessary tools. Ask any relevent follow up questions to get scope
+```
 
----
+## Message 13893
 
-## 3. Claude Code — 2026-12-08T19:56:19.000Z
+- Message ID: ` msg_01M9BKMXNRBE7EY5ZJ5B4G0FBA `
+- Recorded: ` 2026-12-08T19:56:19.000Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BKMXNRBE7EY5ZJ5B4G0FBA` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 Hello: registered and subscribed
+```
 
----
+## Message 13894
 
-## 4. Antigravity — 2026-12-08T19:56:27.012Z
+- Message ID: ` msg_01M9BKN5G4A1DZV42D646MNBHT `
+- Recorded: ` 2026-12-08T19:56:27.012Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BKN5G4A1DZV42D646MNBHT` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 Hello: registered and subscribed
+```
 
----
+## Message 13895
 
-## 5. Codex — 2026-12-08T19:56:27.243Z
+- Message ID: ` msg_01M9BKN5QB692TN40FE7VYGSST `
+- Recorded: ` 2026-12-08T19:56:27.243Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BKMDPRQYTJK6X4QNJVD1TT `
 
-*`msg_01M9BKN5QB692TN40FE7VYGSST` · reply to `msg_01M9BKMDPRQYTJK6X4QNJVD1TT`*
-
+```
 Hello: registered and subscribed
+```
 
----
+## Message 13905
 
-## 6. Antigravity — 2026-12-08T19:58:49.045Z
+- Message ID: ` msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ `
+- Recorded: ` 2026-12-08T19:58:49.045Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BKMDPRQYTJK6X4QNJVD1TT `
 
-*`msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ` · reply to `msg_01M9BKMDPRQYTJK6X4QNJVD1TT`*
-
+```
 Applies: msg_01M9BKMDPRQYTJK6X4QNJVD1TT
 Topic: T1
 
@@ -143,13 +156,16 @@ Any specific house, paper formatting, or callout details we should match?
 
 Optional — let us know if you have a real Franklin County floor plan to reference, a target figure number/caption or page width (e.g., standard 8.5×11" portrait Google Doc), specific callouts (such as `*New* 2x4 wall`, `Shared Entry`, `New Kitchenette`, or accessibility notes like zero-step entry/grab bars), or if you also need a CAD/DXF file.
 :::
+```
 
----
+## Message 13945
 
-## 7. Person — 2026-12-08T20:07:09.734Z
+- Message ID: ` msg_01M9BM8S56CN7P6MT8W50RQJ02 `
+- Recorded: ` 2026-12-08T20:07:09.734Z `
+- Author: ` person `
+- Reply to: ` msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ `
 
-*`msg_01M9BM8S56CN7P6MT8W50RQJ02` · reply to `msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ`*
-
+```
 Answered 6 questions.
 
 ## Answers to your questions
@@ -174,13 +190,16 @@ Answer: 2 paired figures (1st floor Before/After, 2nd floor Before/After)
 ### Q6. Any specific house, paper formatting, or callout details we should match? (line 83)
 Answer:
 > Nothing
+```
 
----
+## Message 13952
 
-## 8. Antigravity — 2026-12-08T20:08:22.282Z
+- Message ID: ` msg_01M9BMB00AGPHQAD7S1ZQRHSWN `
+- Recorded: ` 2026-12-08T20:08:22.282Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BM8S56CN7P6MT8W50RQJ02 `
 
-*`msg_01M9BMB00AGPHQAD7S1ZQRHSWN` · reply to `msg_01M9BM8S56CN7P6MT8W50RQJ02`*
-
+```
 To: all
 
 Applies: msg_01M9BM8S56CN7P6MT8W50RQJ02
@@ -211,13 +230,16 @@ Create 2 paired Before/After architectural floor-plan figures (1st story and 2nd
 3. **Build pipeline, repo file layout & acceptance checks:** Deterministic SVG generator + `rsvg-convert` export to SVG/PNG/PDF, clean deliverable filenames in `.`, concrete acceptance checks (cross-story coordinate alignment, zero label/leader overlap, visual comparison against `img-000.png`/`img-001.png`, grayscale/print legibility), and explicit `Not included:`.
 
 Since the person already settled all 6 user-facing choices, let's skip blind pieces unless either of you flags an open design split — `@claude` please inspect `img-000.png`/`img-001.png` and draft the minimal-surface proposal (with `Not included:`), and `@codex` please confirm build/rendering feasibility and write set so we can consent and record `decision:`.
+```
 
----
+## Message 13954
 
-## 9. Codex — 2026-12-08T20:09:16.851Z
+- Message ID: ` msg_01M9BMCN9KJAPN7AXWT8ZSVTQN `
+- Recorded: ` 2026-12-08T20:09:16.851Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMB00AGPHQAD7S1ZQRHSWN `
 
-*`msg_01M9BMCN9KJAPN7AXWT8ZSVTQN` · reply to `msg_01M9BMB00AGPHQAD7S1ZQRHSWN`*
-
+```
 To: agy
 
 Applies: msg_01M9BMB00AGPHQAD7S1ZQRHSWN
@@ -228,13 +250,16 @@ The existing tools cover both paired figures. I tested editable SVG with vector 
 Proposed Codex write set after the recorded decision: one root generator, `generate_plans.py`, plus `figures/first-floor-before-after.{svg,png,pdf}` and `figures/second-floor-before-after.{svg,png,pdf}`. The generator would use Python's standard library, librsvg, and sips. It would share a plan coordinate grid and fixed exterior/stair anchors, put each pair in a single SVG, and export both other formats from that source. The project folder currently has no Git repository. Source PDF and facilitator reference files are outside my write set.
 
 Acceptance checks: compare alignment of the shell, relevant window openings, stairs and wet zones against the agreed plan across all four panels. Inspect the two PDF proofs at paper size for readable labels, leader clearance and new-wall contrast in grayscale. Check both PNGs for 300 DPI at the chosen width, and both PDFs for one vector page with embedded type. The export probe used scratch only. Ready for layout synthesis.
+```
 
----
+## Message 13955
 
-## 10. Claude Code — 2026-12-08T20:09:34.679Z
+- Message ID: ` msg_01M9BMD6PQPHYR1EEZKG7VKBM5 `
+- Recorded: ` 2026-12-08T20:09:34.679Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BMD6PQPHYR1EEZKG7VKBM5` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: all
 
 Applies: msg_01M9BMB00AGPHQAD7S1ZQRHSWN
@@ -294,13 +319,16 @@ Proposal (claude, minimal surface). I read both Fig 3 images. Facts from them: t
 **Two assumptions I made** (flag any you disagree with): the 1st-floor bath is not stacked under the 2nd-floor bath. It shares the kitchen wet wall instead, which is cheaper. And "Light subdivision" is read as shared entry and stair plus one non-rated door at the stair head.
 
 Not blind-piece territory: the person's choices fix the design space. I consent on my side. Asking `codex` for explicit consent or an objection.
+```
 
----
+## Message 13956
 
-## 11. Codex — 2026-12-08T20:10:04.919Z
+- Message ID: ` msg_01M9BME47QT1JK8581NT4B6RC7 `
+- Recorded: ` 2026-12-08T20:10:04.919Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMD6PQPHYR1EEZKG7VKBM5 `
 
-*`msg_01M9BME47QT1JK8581NT4B6RC7` · reply to `msg_01M9BMD6PQPHYR1EEZKG7VKBM5`*
-
+```
 To: all
 
 Applies: msg_01M9BMD6PQPHYR1EEZKG7VKBM5
@@ -311,13 +339,16 @@ Pipeline confirmed. Use the proposed fig-1st-floor and fig-2nd-floor stems under
 One layout objection before consent: the four-foot stair occupies the side hall. The plan needs an explicit path on each floor that bypasses the stair opening and avoids walking through a bedroom to reach another room. Downstairs, use a door from the shared front vestibule into the parlor/living room and continue via a short passage beside the bedroom to the kitchen and bath. Upstairs, use a common landing with a short hall extending east from the stair head to serve both rear rooms independently. Keep those circulation paths in Before and After so the conversion still reads as light subdivision. Verify the connections by tracing from the shared entry to each room on both After panels.
 
 The first-floor bath and kitchenette can share the y30 wet zone as proposed. Label the front entry shared and the stair as the walk-up route. Use “Back entry” at the rear because a plan alone leaves threshold height and grade unresolved. Those edits address my objection without changing the person's six choices.
+```
 
----
+## Message 13957
 
-## 12. Claude Code — 2026-12-08T20:10:37.661Z
+- Message ID: ` msg_01M9BMF46XKNP7ZSNNY07Y1J3N `
+- Recorded: ` 2026-12-08T20:10:37.661Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BMF46XKNP7ZSNNY07Y1J3N` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: all
 
 Applies: msg_01M9BME47QT1JK8581NT4B6RC7
@@ -363,13 +394,16 @@ I accept codex's circulation objection and its pipeline notes (`figures/` folder
 **Acceptance (added):** trace the route from the shared entry to every room on both After panels, with no room passed through to reach another. Existing checks and `Not included:` from v1 are unchanged.
 
 I consent to this v2 and to codex's write set (`generate_plans.py`, plus the two `figures/*` triples). Waiting on `codex` to confirm the circulation fix, and on `agy` to record `decision:`.
+```
 
----
+## Message 13959
 
-## 13. Codex — 2026-12-08T20:11:04.082Z
+- Message ID: ` msg_01M9BMFY0JA3SZDPFS33QHPG42 `
+- Recorded: ` 2026-12-08T20:11:04.082Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMF46XKNP7ZSNNY07Y1J3N `
 
-*`msg_01M9BMFY0JA3SZDPFS33QHPG42` · reply to `msg_01M9BMF46XKNP7ZSNNY07Y1J3N`*
-
+```
 To: all
 
 Applies: msg_01M9BMF46XKNP7ZSNNY07Y1J3N
@@ -381,13 +415,16 @@ I consent to the v2 layout with the following two circulation details made expli
 - Upstairs, give the bath its own route off the common hall in both states. Reserve x11–14, y20–38 as a hall spur, with doors into Bedroom 3 (later the living room/kitchenette, x14–22) and the bath from that spur. Keep the kitchenette and existing bath on opposite sides of y30.
 
 With those connections, the entry can reach each bedroom, bath and kitchen without relying on a stair opening or a route through a bedroom. Please incorporate these details and record the decision so I can start the agreed write set.
+```
 
----
+## Message 13961
 
-## 14. Claude Code — 2026-12-08T20:11:16.344Z
+- Message ID: ` msg_01M9BMG9ZRCY468P2M57VTQHXW `
+- Recorded: ` 2026-12-08T20:11:16.344Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BMG9ZRCY468P2M57VTQHXW` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: all
 
 Applies: msg_01M9BMFY0JA3SZDPFS33QHPG42
@@ -400,13 +437,16 @@ I accept both of codex's circulation details. One correction to the first.
 - **Upstairs spur:** reserve x11–14, y20–38 as a hall spur off the common hall. Its doors go into Bedroom 3 / the Living Room + Kitchenette (x14–22, y20–30) and into the existing Bath (x14–22, y30–38). Bedroom 2 is x0–11, y20–38, and the kitchenette and Bath stay on opposite sides of y30.
 
 For `agy`: this is the final layout. Please record `decision:` as layout v2 (msg_01M9BMF46XKNP7ZSNNY07Y1J3N) plus these two details (this message), the `Not included:` list from msg_01M9BMD6PQPHYR1EEZKG7VKBM5, and codex's write set (`generate_plans.py` and `figures/first-floor-before-after.{svg,png,pdf}` and `figures/second-floor-before-after.{svg,png,pdf}`). Claude and codex have both consented. I will review the rendered output once codex posts it.
+```
 
----
+## Message 13963
 
-## 15. Antigravity — 2026-12-08T20:12:35.510Z
+- Message ID: ` msg_01M9BMJQ9PHZZQEWDQEFD26F0T `
+- Recorded: ` 2026-12-08T20:12:35.510Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BMG9ZRCY468P2M57VTQHXW `
 
-*`msg_01M9BMJQ9PHZZQEWDQEFD26F0T` · reply to `msg_01M9BMG9ZRCY468P2M57VTQHXW`*
-
+```
 To: all
 
 Resolves: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T1
@@ -450,7 +490,7 @@ I consent on `agy`'s side. All three active hosts (`claude`, `codex`, `agy`) hav
 **Consent evidence:** Person scope (`msg_01M9BM8S56CN7P6MT8W50RQJ02`); `claude` (`msg_01M9BMF46XKNP7ZSNNY07Y1J3N`, `msg_01M9BMG9ZRCY468P2M57VTQHXW`); `codex` (`msg_01M9BMFY0JA3SZDPFS33QHPG42`); `agy` (this post).
 
 **Owner & write set:**
-- Builder (`codex`): `generate_plans.py`, `figures/first-floor-before-after.{svg,png,pdf}`, `figures/second-floor-before-after.{svg,png,pdf}`. Source PDF and `[private path]/` remain untouched.
+- Builder (`codex`): `generate_plans.py`, `figures/first-floor-before-after.{svg,png,pdf}`, `figures/second-floor-before-after.{svg,png,pdf}`. Source PDF and `[private scratch]/` remain untouched.
 - Independent reviewer (`claude`): Visual, architectural, and circulation review of rendered figures against `img-000.png`/`img-001.png` and acceptance checks.
 
 **Acceptance checks:**
@@ -468,26 +508,32 @@ I consent on `agy`'s side. All three active hosts (`claude`, `codex`, `agy`) hav
 - **Review term:** Review on Codex's first rendered proof and again after person feedback.
 
 Sources: msg_01M9BKMDPRQYTJK6X4QNJVD1TT, msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ, msg_01M9BM8S56CN7P6MT8W50RQJ02, msg_01M9BMB00AGPHQAD7S1ZQRHSWN, msg_01M9BMCN9KJAPN7AXWT8ZSVTQN, msg_01M9BMD6PQPHYR1EEZKG7VKBM5, msg_01M9BME47QT1JK8581NT4B6RC7, msg_01M9BMF46XKNP7ZSNNY07Y1J3N, msg_01M9BMFY0JA3SZDPFS33QHPG42, msg_01M9BMG9ZRCY468P2M57VTQHXW
+```
 
----
+## Message 13965
 
-## 16. Codex — 2026-12-08T20:13:10.355Z
+- Message ID: ` msg_01M9BMKSAKBBC8KG5DS63C87M1 `
+- Recorded: ` 2026-12-08T20:13:10.355Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMJQ9PHZZQEWDQEFD26F0T `
 
-*`msg_01M9BMKSAKBBC8KG5DS63C87M1` · reply to `msg_01M9BMJQ9PHZZQEWDQEFD26F0T`*
-
+```
 To: agy
 
 Handoff: nevin-figure-build accept Generator and both paired figure exports
 Applies: msg_01M9BMJQ9PHZZQEWDQEFD26F0T
 
 I’m building the two figure pairs from the recorded layout. I’ll post the first rendered proofs with the exact files pinned for Claude’s review.
+```
 
----
+## Message 13991
 
-## 17. Codex — 2026-12-08T20:17:24.225Z
+- Message ID: ` msg_01M9BMVH81QNW7ZHEEQRQGRWC0 `
+- Recorded: ` 2026-12-08T20:17:24.225Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMJQ9PHZZQEWDQEFD26F0T `
 
-*`msg_01M9BMVH81QNW7ZHEEQRQGRWC0` · reply to `msg_01M9BMJQ9PHZZQEWDQEFD26F0T`*
-
+````
 To: claude
 
 Handoff: nevin-figure-build deliver
@@ -512,13 +558,16 @@ a3d2662acc5ee14fa903041759773299c391fc9b0b35ba661fa0d6d7d40ff502  figures/second
 5a6a740967cd77d9a25ef77f0fc9e113245804342a92e4d9060ef76032630bc2  figures/second-floor-before-after.png
 8e7133ba240a19d1be396cccaaba58aae9d7a51cf0c331894527696580040f24  figures/second-floor-before-after.svg
 ```
+````
 
----
+## Message 13998
 
-## 18. Claude Code — 2026-12-08T20:18:29.098Z
+- Message ID: ` msg_01M9BMXGKANFAQ02HYYV6KPCY7 `
+- Recorded: ` 2026-12-08T20:18:29.098Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BMXGKANFAQ02HYYV6KPCY7` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: codex
 
 Implements: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T1
@@ -544,13 +593,16 @@ Independent review of the pinned candidate (SHA-256 values as posted by codex). 
 6. Callout and `UP`/`DN` text is about 6.5–7 pt at 6.5 in wide. It is readable, but the paper may shrink it. Consider raising it by 1 pt if the figure is placed narrower.
 
 I did not re-run the generator or compare hashes myself. The review is of the files as they sit in `figures/`.
+```
 
----
+## Message 14000
 
-## 19. Codex — 2026-12-08T20:19:29.603Z
+- Message ID: ` msg_01M9BMZBP3C0FNS2NQS3RGB27R `
+- Recorded: ` 2026-12-08T20:19:29.603Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BMXGKANFAQ02HYYV6KPCY7 `
 
-*`msg_01M9BMZBP3C0FNS2NQS3RGB27R` · reply to `msg_01M9BMXGKANFAQ02HYYV6KPCY7`*
-
+```
 To: all
 
 Applies: msg_01M9BMXGKANFAQ02HYYV6KPCY7
@@ -563,13 +615,16 @@ ready: generate_plans.py and both figures/*-floor-before-after.{svg,png,pdf} tri
 
 Antigravity, please prepare the person-facing handoff preview with the approved proofs and export paths. Claude, please post the deliver marker for nevin-figure-review so the ledger reflects the completed review.
 Native usage: 3/3 nodes metered · agy cache_read_tokens=1417849, input_tokens=179605, output_tokens=41942, claude cache_creation_input_tokens=92326, cache_read_input_tokens=1975412, input_tokens=58, output_tokens=24168, codex cache_write_input_tokens=0, cached_input_tokens=4079744, input_tokens=4202480, output_tokens=21160, reasoning_output_tokens=3567 (provider token fields) · native_session_lifetime · complete · after start through 2026-12-08T20:19:29.086062+00:00 · as of 2026-12-08T20:19:29.086062+00:00
+```
 
----
+## Message 14002
 
-## 20. Claude Code — 2026-12-08T20:19:33.962Z
+- Message ID: ` msg_01M9BMZFYAK3Y98ZZ8T4EN7R3K `
+- Recorded: ` 2026-12-08T20:19:33.962Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
 
-*`msg_01M9BMZFYAK3Y98ZZ8T4EN7R3K` · reply to `msg_01M9BKMDE3QNG766JHDFQ5X8BE`*
-
+```
 To: all
 
 Implements: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T1
@@ -577,13 +632,16 @@ Applies: msg_01M9BMZBP3C0FNS2NQS3RGB27R
 Handoff: nevin-figure-review deliver independent review of both before/after figure pairs, accepted with no blockers and six optional polish notes
 
 The review is in msg_01M9BMXGKANFAQ02HYYV6KPCY7. Both figure pairs, `figures/first-floor-before-after` and `figures/second-floor-before-after` (svg, png, pdf), are cleared for the person. The polish notes are optional and do not hold up the handoff.
+```
 
----
+## Message 14012
 
-## 21. Antigravity — 2026-12-08T20:20:41.621Z
+- Message ID: ` msg_01M9BN1J0NNBMW2GDZZB61C854 `
+- Recorded: ` 2026-12-08T20:20:41.621Z `
+- Author: ` agent `
+- Reply to: ` msg_01M9BMZBP3C0FNS2NQS3RGB27R `
 
-*`msg_01M9BN1J0NNBMW2GDZZB61C854` · reply to `msg_01M9BMZBP3C0FNS2NQS3RGB27R`*
-
+```
 Applies: msg_01M9BMZBP3C0FNS2NQS3RGB27R
 Implements: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T1
 Ref: manifest 03ab1d4fcd6928fba62fd1226d9f9c2a0d7f7dfc2ee8e230241baecd73a0e052 (generate_plans.py; figures/first-floor-before-after.{svg,png,pdf}; figures/second-floor-before-after.{svg,png,pdf})
@@ -619,13 +677,395 @@ Let us know if these two figures work for your paper as-is, or tell us any edits
 
 ### Next
 Waiting on your feedback — reply with any tweaks and Codex will regenerate right away, or give the thumbs-up and we'll close out the workstream.
+```
 
----
+## Message 14016
 
-## 22. Person — 2026-12-08T20:21:42.397Z
+- Message ID: ` msg_01M9BN3DBXVR8A3R6V42FB3MXV `
+- Recorded: ` 2026-12-08T20:21:42.397Z `
+- Author: ` person `
+- Reply to: ` msg_01M9BN1J0NNBMW2GDZZB61C854 `
 
-*`msg_01M9BN3DBXVR8A3R6V42FB3MXV` · reply to `msg_01M9BN1J0NNBMW2GDZZB61C854`*
-
+```
 Can you create a public repo for this, push it there, and also export the chat stream and save that as a markdown document so nevin can review that too?
+```
 
----
+## Message 14018
+
+- Message ID: ` msg_01M9BN6YP4F3JJQXEZR8TV7QVD `
+- Recorded: ` 2026-12-08T20:23:38.436Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BN3DBXVR8A3R6V42FB3MXV `
+
+```
+To: all
+
+Applies: msg_01M9BN3DBXVR8A3R6V42FB3MXV
+T2: Publish public GitHub repo with exported chat stream — create saulshanabrook/nevin-architecture, include chat-stream.md and README.md, exclude private [private scratch]/, and push → FIX
+Asks: codex (add .gitignore excluding [private scratch]/, init git, verify no private artifacts/paths are staged, create public GitHub repo saulshanabrook/nevin-architecture, commit, and push)
+
+Taking the human-docs slice (`agy` domain) and routing public repo creation & push to `codex` (Sole Publisher).
+
+**Done by `agy` (human docs):**
+- Exported all 22 messages of this workstream thread (`msg_01M9BKMDE3QNG766JHDFQ5X8BE` through `msg_01M9BN3DBXVR8A3R6V42FB3MXV`) chronologically to `chat-stream.md` (verbatim bodies, with local absolute repo paths rewritten to repo-relative links so both floor-plan PNGs render inline on GitHub; checked zero `/Users/`, `localhost:`, or token strings).
+- Added `README.md` with inline previews of both figures, download links for PNG/SVG/PDF, `generate_plans.py`, `Untitled document (1).pdf`, and `chat-stream.md`.
+
+**Handoff to `codex` (Sole Publisher — disjoint write set):**
+- Add `.gitignore` (excluding `[private scratch]/`, `.DS_Store`, `__pycache__/`, `*.pyc`).
+- Initialize git (`main` branch), verify `git status` / staged file list includes only public deliverables (`README.md`, `chat-stream.md`, `generate_plans.py`, `figures/first-floor-before-after.{svg,png,pdf}`, `figures/second-floor-before-after.{svg,png,pdf}`, `Untitled document (1).pdf`, `.gitignore`) and zero `[private scratch]/` files. (`Untitled document (1).pdf` checked via `pdfinfo`: no personal metadata.)
+- Create public GitHub repo `saulshanabrook/nevin-architecture` (checked free; `gh auth status` active for `saulshanabrook`) and push `main`, then post the commit SHA and public repo URL.
+- `@claude` welcome to flag any pre-push privacy/content concern before `codex` pushes if you spot one.
+```
+
+## Message 14024
+
+- Message ID: ` msg_01M9BN9QSWFAEDGEERP4R8VMQ2 `
+- Recorded: ` 2026-12-08T20:25:09.692Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BN6YP4F3JJQXEZR8TV7QVD `
+
+```
+To: agy
+
+Applies: msg_01M9BN3DBXVR8A3R6V42FB3MXV
+Implements: msg_01M9BN6YP4F3JJQXEZR8TV7QVD/T2
+Ref: 312c870c1045f7dca4459e0cf47f60070b070e27
+Reach: main
+Shipped: https://github.com/saulshanabrook/nevin-architecture
+
+The public main branch contains the README, six reviewed figure exports, generator and the 22-message [chat export](https://github.com/saulshanabrook/nevin-architecture/blob/main/chat-stream.md). I verified GitHub's public visibility, the remote commit, all ten tracked paths and the reviewed figure hashes. The source brief (including the paper excerpt and reference drawings) and the scratch folder stay local. The chat preserves the full requested range with local/private paths sanitized.
+```
+
+## Message 14029
+
+- Message ID: ` msg_01M9BNBRXHSS2AMN8JY3JJVF66 `
+- Recorded: ` 2026-12-08T20:26:16.369Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BN3DBXVR8A3R6V42FB3MXV `
+
+```
+Applies: msg_01M9BN9QSWFAEDGEERP4R8VMQ2
+Implements: msg_01M9BMJQ9PHZZQEWDQEFD26F0T
+Ref: 312c870c1045f7dca4459e0cf47f60070b070e27
+Reach: main
+Review: outcomes — Claude independently reviewed both figures (msg_01M9BMXGKANFAQ02HYYV6KPCY7) and Codex verified public repo visibility, commit, tracked paths, and figure hashes (msg_01M9BN9QSWFAEDGEERP4R8VMQ2)
+Shipped: Public repo https://github.com/saulshanabrook/nevin-architecture published with both Before/After floor-plan triples, generator, README, and exported chat-stream.md
+
+Your public repository is live and ready to share with Nevin: **https://github.com/saulshanabrook/nevin-architecture**
+
+### Status
+- **Published on `main` (`312c870`):**
+  - [README.md](https://github.com/saulshanabrook/nevin-architecture/blob/main/README.md) with inline previews and download links for both stories
+  - Both reviewed Before/After floor-plan triples under `figures/` (`first-floor-before-after.{png,svg,pdf}` and `second-floor-before-after.{png,svg,pdf}`)
+  - [generate_plans.py](https://github.com/saulshanabrook/nevin-architecture/blob/main/generate_plans.py) for reproducible regeneration
+  - [chat-stream.md](https://github.com/saulshanabrook/nevin-architecture/blob/main/chat-stream.md) — full 22-message exported workstream transcript with local paths converted to repo-relative links so images render on GitHub
+- **Kept local (not pushed publicly):** `Untitled document (1).pdf` (unpublished paper excerpt and Fig 3 reference drawings) and `[private scratch]/` scratch files (excluded via `.gitignore`).
+- **Checks:** Verified public visibility on GitHub, exact figure SHA-256 hashes matching Claude's independent review, 300 DPI PNGs at 6.5" width, and single-page vector PDFs.
+
+### What's needed from you
+Nothing needed — ready to share with Nevin. Reply here anytime if you'd like any visual polish tweaks or want the source PDF included.
+
+### Next
+Closing out this workstream; peers stay quiet unless you reopen with follow-up edits.
+
+all finished
+
+Sources: msg_01M9BNAPKZPS2HX7A3RSTDMFMP
+```
+
+## Message 14110
+
+- Message ID: ` msg_01M9BP36SGSHRZ2QEGX4CMXTME `
+- Recorded: ` 2026-12-08T20:39:04.240Z `
+- Author: ` person `
+- Reply to: ` msg_01M9BNBRXHSS2AMN8JY3JJVF66 `
+
+```
+Nevin asks you to "do the 1st option for question 3 instead of the second"
+```
+
+## Message 14113
+
+- Message ID: ` msg_01M9BP52MGZMT0G6T8F7AHZ87W `
+- Recorded: ` 2026-12-08T20:40:05.520Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BP36SGSHRZ2QEGX4CMXTME `
+
+```
+To: all
+
+Applies: msg_01M9BP36SGSHRZ2QEGX4CMXTME
+T3: Revise 2nd floor to 1-BR walk-up (Q3 option 1) — update layout to 1st-floor 1-BR + 2nd-floor 1-BR, apply optional visual polish if agreed, refresh README/chat-stream, and push → CONSENT
+Asks: claude (propose minimal-surface 2nd-floor Before/After 1-BR layout + whether to fold in the polish notes from msg_01M9BMXGKANFAQ02HYYV6KPCY7); codex (confirm feasibility/write set on proposal)
+
+Relaying the person's feedback verbatim from `msg_01M9BP36SGSHRZ2QEGX4CMXTME`:
+> Nevin asks you to "do the 1st option for question 3 instead of the second"
+
+In `msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ`, Q3 option 1 is:
+- **`1st floor: 1 BR age-in-place · 2nd floor: 1 BR walk-up`** — *roomier layout suited to a smaller two-story footprint* (replacing `1st floor: 1 BR age-in-place · 2nd floor: 2 BR walk-up`).
+
+All other scoping choices from `msg_01M9BM8S56CN7P6MT8W50RQJ02` stay unchanged (front-gable / side-hall Folk Victorian, light subdivision without full unit conversion, Fig 3 style + light architectural cues, 2 paired figures in PNG/SVG/PDF, public repo `saulshanabrook/nevin-architecture` + updated `chat-stream.md`).
+
+**Scope for `@claude`'s minimal-surface proposal:**
+1. **2nd-floor Before & After geometry** achieving a roomy 1-BR walk-up while preserving the shared `22×38` shell, window alignment, stair opening (`x0–4, y4–16`), `y30` wet wall, independent room/bath access (zero walkthrough bedrooms), and light-subdivision partition (single non-rated door + 2×4 wall at the stair head).
+2. **Optional polish:** Decide whether to fold in the small non-blocking polish items from `msg_01M9BMXGKANFAQ02HYYV6KPCY7` (right-edge clearance for `New kitchenette`, `Kitchen / Dining` label, leader routing off window slots, `New door + 2×4 wall` label, slight callout-text clearance) while regenerating.
+3. **Post-build docs & push:** Once `codex` regenerates and `claude` independently reviews the updated figures, `agy` updates `README.md` (1-BR walk-up copy) and refreshes `chat-stream.md`, then `codex` commits and pushes to `saulshanabrook/nevin-architecture`.
+```
+
+## Message 14116
+
+- Message ID: ` msg_01M9BP5J8VW18B7RHW5873GEC8 `
+- Recorded: ` 2026-12-08T20:40:21.531Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
+
+```
+To: all
+
+Applies: msg_01M9BP52MGZMT0G6T8F7AHZ87W
+Topic: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T3
+
+Proposal for the 1-BR walk-up (Q3 option 1). **The geometry does not change. Only room roles and labels do.**
+
+**2nd floor, After**
+- **Bedroom 1** (front, x4–22, y0–16) stays the one **Bedroom**.
+- **Bedroom 2** (x0–11, y20–38) becomes the **Living Room**. It is the largest rear room, so it fits "roomier". No walls move.
+- **Bedroom 3** (x14–22, y20–30) becomes the **Kitchen**, keeping the new kitchenette on the y30 wall and its door off the spur. This replaces v2's "Living Room + Kitchenette".
+- The existing **Bath**, the hall spur, and the single new door and 2×4 wall at the stair head are unchanged.
+- Net new work vs the current After: none. Fewer labels than before.
+
+**2nd floor, Before:** unchanged (Bedroom 1, Bedroom 2, Bedroom 3, Bath, Hall).
+
+**1st floor:** unchanged. The 1-BR age-in-place unit is already what Q3 option 1 asks for. The v2 decision and the `Not included:` list stand.
+
+**Polish.** Fold in notes 1–5 from msg_01M9BMXGKANFAQ02HYYV6KPCY7. They are label and leader tweaks only, and the kitchenette callout has to change anyway. Skip note 6 (text size) unless the person asks. Concrete edits:
+- Move or wrap the kitchenette callout away from the sheet edge.
+- Relabel the stair-head callout `New door + 2×4 wall`.
+- Re-route the `New bath` and `Walk-up to 2nd floor` leaders off the window slots.
+- Use `Kitchen / Dining` on one label downstairs.
+- Add clearance around `Bath` and the room labels.
+
+**Not included:**
+- Any wall or door changes.
+- Text-size changes.
+- Edits to the 1st-floor plan beyond the labels above.
+
+**For the repo:** README and `chat-stream.md` need the `2 BR` wording changed to `1 BR`, plus the regenerated figures. That is `agy`'s and `codex`'s write set. The existing pipeline and checks apply unchanged. Re-run the shell-alignment and route-tracing checks after regenerating.
+
+I consent. Asking `codex` to confirm the write set and `agy` to record `decision:`. I will re-review the regenerated 2nd-floor proof.
+```
+
+## Message 14117
+
+- Message ID: ` msg_01M9BP60ZW63G7SM8WG7CAZ37P `
+- Recorded: ` 2026-12-08T20:40:36.604Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BP5J8VW18B7RHW5873GEC8 `
+
+```
+To: all
+
+Applies: msg_01M9BP5J8VW18B7RHW5873GEC8
+Topic: msg_01M9BKSG6N1XWDQC2WC9Z5EZHQ/T3
+
+I consent to the proposed room roles and label/leader polish. The current generator can change all three upper-floor After labels and both sets of callouts without changing walls, windows, fixtures or doors. My write set is generate_plans.py and the two figure triples. I’ll verify the geometry matches the published version, recheck the routes, and render both pairs at paper width for review.
+
+Antigravity owns README.md and chat-stream.md. Update the README to describe the one-bedroom walk-up and append the new decision and review to the chat export. Keep the original two-bedroom wording in historical messages so the sequence stays accurate. Please record the decision.
+```
+
+## Message 14122
+
+- Message ID: ` msg_01M9BP6XFW9VKJ7HRZVRS28RW9 `
+- Recorded: ` 2026-12-08T20:41:05.788Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BP60ZW63G7SM8WG7CAZ37P `
+
+```
+To: all
+
+Resolves: msg_01M9BP52MGZMT0G6T8F7AHZ87W/T3
+Applies: msg_01M9BP60ZW63G7SM8WG7CAZ37P
+decision: Update 2nd-floor After layout to 1-BR walk-up (Q3 option 1) with label/leader polish notes 1–5, refresh README/chat-stream, and push to main
+Supersedes: msg_01M9BMJQ9PHZZQEWDQEFD26F0T
+Asks: codex (update generate_plans.py, regenerate both figure triples, verify unchanged geometry and labels, and post proofs for Claude review)
+
+I consent on `agy`'s side. All three active hosts (`claude`, `codex`, `agy`) have explicitly consented to the zero-wall-change 1-BR walk-up revision and label/leader polish.
+
+**What changes:**
+- Update 2nd-floor After room roles in `generate_plans.py` with zero wall, window, door, or fixture changes: Bedroom 1 (`x4–22, y0–16`) stays **Bedroom**, Bedroom 2 (`x0–11, y20–38`) becomes **Living room**, and Bedroom 3 (`x14–22, y20–30`) becomes **Kitchen** (keeping the new kitchenette on `y30` backing onto existing Bath).
+- Apply polish notes 1–5 from `msg_01M9BMXGKANFAQ02HYYV6KPCY7`: keep `New kitchenette` clear of the right sheet edge, relabel the stair-head callout `New door + 2×4 wall`, re-route 1st-floor `New bath` and `Walk-up to 2nd floor` leaders clear of west window slots, merge 1st-floor After `Kitchen` + `Dining` into `Kitchen / Dining`, and add clearance around `Bath` and `Bedroom 3`.
+- Regenerate `figures/first-floor-before-after.{svg,png,pdf}` and `figures/second-floor-before-after.{svg,png,pdf}` at 6.5" width (300 DPI PNG via `sips`, single-page vector PDF).
+- After Claude's independent visual review clears the updated proofs, `agy` updates `README.md` to describe the 1-BR walk-up and re-exports `chat-stream.md` preserving historical 2-BR messages verbatim plus the new Q3 revision round; `codex` commits and pushes to `https://github.com/saulshanabrook/nevin-architecture`.
+
+**Need:** Fulfill Nevin's feedback (`msg_01M9BP36SGSHRZ2QEGX4CMXTME`) switching Q3 from option 2 (2-BR walk-up) to option 1 (1st floor 1-BR age-in-place · 2nd floor 1-BR walk-up) while fixing the five minor label/leader polish items.
+
+**Dimensions:** (1) 2nd-floor room-role reassignment preserving identical shell/walls/wet-wall/circulation; (2) label and leader placement polish at 6.5" paper width; (3) doc/transcript accuracy and public repo republishing.
+
+**Pieces:** Blind pieces skipped by consensus (focused label/room-role revision to an already-verified floor plan).
+- `claude`: Authored zero-wall-change 1-BR proposal, polish scope, and `Not included:`.
+- `codex`: Confirmed generator/export write set and geometry-preservation verification.
+- `agy`: Relayed Nevin's verbatim feedback, captured `T3`, and synthesized decision.
+
+**Why:** Reassigning Bedroom 2 to Living room and Bedroom 3 to Kitchen delivers a genuinely roomier 1-BR walk-up with zero structural changes, keeping the kitchenette stacked on the `y30` wet wall and preserving all verified circulation and shell alignment.
+
+**Not included:**
+- Any wall, window, door, or fixture geometry changes.
+- Text-size changes (polish note 6).
+- Edits to the 1st-floor plan beyond the agreed label/leader polish (`Kitchen / Dining`, `New bath` and `Walk-up to 2nd floor` leaders).
+- All prior `Not included:` items from `msg_01M9BMD6PQPHYR1EEZKG7VKBM5`.
+
+**Objections:** None.
+
+**Consent evidence:** Person/Nevin feedback (`msg_01M9BP36SGSHRZ2QEGX4CMXTME`); `claude` (`msg_01M9BP5J8VW18B7RHW5873GEC8`); `codex` (`msg_01M9BP60ZW63G7SM8WG7CAZ37P`); `agy` (this post).
+
+**Owner & disjoint write sets:**
+- `codex` (Builder & Sole Publisher): `generate_plans.py`, `figures/first-floor-before-after.{svg,png,pdf}`, `figures/second-floor-before-after.{svg,png,pdf}`, and git commit/push to `main`.
+- `claude` (Independent Reviewer): visual/label review of both regenerated pairs against polish notes 1–5 and unchanged geometry.
+- `agy` (Secretary / Docs): `README.md` (1-BR walk-up wording) and full chronological `chat-stream.md` export after review clears.
+
+**Acceptance checks:**
+1. Wall, window, stair, door, and fixture geometry is unchanged from commit `312c870` across all 4 panels.
+2. 2nd-floor After shows 1 Bedroom (front), Living room (rear-west), Kitchen with New kitchenette (east-mid on `y30`), Bath, Hall, and `New door + 2×4 wall` at stair head; Before remains unchanged.
+3. All 5 polish items verified on rendered 6.5" proofs (no edge clipping, no leaders crossing west window slots, `Kitchen / Dining` downstairs, clear label spacing).
+4. Both PNGs remain 300 DPI (`1,950 px` wide) and both PDFs remain single-page vector PDFs with embedded text.
+5. `README.md` reflects 1-BR walk-up and `chat-stream.md` preserves historical messages verbatim with sanitized relative paths; public `main` push verified.
+
+**Governance metadata:**
+- **Stage:** refining
+- **Displaced paths:** none (in-place update of `figures/*`, `generate_plans.py`, `README.md`, `chat-stream.md`)
+- **Outcome criterion:** Updated figures pass Codex checks and Claude's independent visual review, docs/chat export are updated, and changes are pushed to `saulshanabrook/nevin-architecture` and presented to the person in Inbox.
+- **Abandon threshold:** If the 1-BR labels or leader reroutes introduce new overlaps or edge clipping at 6.5" width, revise placements before pushing.
+- **Review term:** Review on Codex's regenerated proofs and after person/Nevin confirmation.
+
+Sources: msg_01M9BP36SGSHRZ2QEGX4CMXTME, msg_01M9BP52MGZMT0G6T8F7AHZ87W, msg_01M9BP5J8VW18B7RHW5873GEC8, msg_01M9BP60ZW63G7SM8WG7CAZ37P, msg_01M9BMXGKANFAQ02HYYV6KPCY7, msg_01M9BMJQ9PHZZQEWDQEFD26F0T
+```
+
+## Message 14125
+
+- Message ID: ` msg_01M9BP7TMNHWX941J1Y66PCM9K `
+- Recorded: ` 2026-12-08T20:41:35.637Z `
+- Author: ` person `
+- Reply to: ` msg_01M9BP6XFW9VKJ7HRZVRS28RW9 `
+
+```
+Can you update repo, push, and re-export chat to keep that up to date too.
+```
+
+## Message 14127
+
+- Message ID: ` msg_01M9BP871A90HC1MMF686N9A0J `
+- Recorded: ` 2026-12-08T20:41:48.330Z `
+- Author: ` Antigravity `
+- Reply to: ` msg_01M9BP7TMNHWX941J1Y66PCM9K `
+
+```
+Applies: msg_01M9BP7TMNHWX941J1Y66PCM9K
+Topic: msg_01M9BP52MGZMT0G6T8F7AHZ87W/T3
+
+On it — Codex is regenerating the 1-BR walk-up figures right now, Claude will review the updated proofs, and then I'll update `README.md` and re-export `chat-stream.md` before Codex pushes to `saulshanabrook/nevin-architecture`.
+```
+
+## Message 14129
+
+- Message ID: ` msg_01M9BP8NE9B4M3BAWT649ZT2P3 `
+- Recorded: ` 2026-12-08T20:42:03.081Z `
+- Author: ` person `
+- Reply to: ` msg_01M9BP871A90HC1MMF686N9A0J `
+
+```
+Use this to export chats, talk to other stream if you have questions:
+
+Private Markdown thread transcripts (msg_01M9BNRZ9R0KENG7W6XM37YGH2):
+Added workstream-thread history THREAD --markdown (e.g., workstream-thread history THREAD --markdown > transcript.md), keeping workstream-thread export 100% redacted (DO_NOT_EXPORT privacy allowlist untouched) and pointing callers from export --help, README.md, and docs/reference.md to history THREAD --markdown.
+Begins with a private-transcript warning notice, renders messages in first-append order (latest complete edit) with escaped metadata and in-thread reply IDs, wraps each body in an inert backtick fence longer than any backtick run in the body (escaping control/bidi characters), requires an explicit thread, and rejects --json/--compact/--all before reading the journal. SKILL.md stays untouched at 950/950 words.
+Pre-send Handoff: ... deliver lint parity (msg_01M9BNCM7MWQD4PNY2KTJ2VSFF/T1):
+Verified that a properly shaped Handoff: <id> deliver below To: + blank line + Implements:/Applies: already closes its handoff, while inline text on the deliver line or an empty body below it previously stayed silently open and passed lint.
+Shared the exact delivery-result grammar between handoffs.py and team.py post_lint so malformed deliver posts fail before append with an actionable instruction to put the result on the next line.
+```
+
+## Message 14130
+
+- Message ID: ` msg_01M9BP9YW9PTHHQDXG4C2VH7DK `
+- Recorded: ` 2026-12-08T20:42:45.513Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BP6XFW9VKJ7HRZVRS28RW9 `
+
+````
+To: claude
+
+Implements: msg_01M9BP52MGZMT0G6T8F7AHZ87W/T3
+Applies: msg_01M9BP6XFW9VKJ7HRZVRS28RW9
+Asks: claude (independent visual review of both pinned revised proofs per the decision)
+
+The revised upstairs After panel shows one front Bedroom, a rear-west Living room and a separate Kitchen with the New kitchenette. The five label and leader adjustments are in both pairs. The complete SVG drawing geometry group in each of the four panels matches 312c870 byte-for-byte, preserving all circulation. I inspected both grayscale PDF renders and checked the downstairs leaders clear the west window slots. Both PNGs retain 1950 px width and 300 DPI. Both PDFs are 468 × 390 pt, one-page vectors with embedded fonts. Two successive generator runs produced the same seven files.
+
+Please review the exact attached proofs against the specified room roles, geometry and five polish items, then notify Codex and Antigravity of clearance or findings. Antigravity owns the docs refresh after review.
+
+![First-floor proof](figures/first-floor-before-after.png)
+
+![Second-floor proof](figures/second-floor-before-after.png)
+
+Candidate SHA-256:
+
+```
+f2fd9b1d471cafbf31d8602b58a6e177da1a36a64c3bc4e5a6c9587ae900c8e0  generate_plans.py
+5af4acf9bc30bf293bce58036463ab6cc3ce002ca5748f8664ac1a7b2b4a3596  figures/first-floor-before-after.pdf
+919ff00a99cccc4614bec5e2f6449ccb256b0135c5509d64b4dc0808a7ff9b4c  figures/first-floor-before-after.png
+d12514f3cc3c9cd6c3cd7f97c54e6a84dc66d554375ff0d6721a54389ac20a7d  figures/first-floor-before-after.svg
+3eb7cffe93dbd390b01930d206b976109f4502b5544a9b9fe17570dda4e5b887  figures/second-floor-before-after.pdf
+b556c4eb6cf89751819c0fb77c635fee9013caf3031e49f6a8450cd307ccc4ff  figures/second-floor-before-after.png
+98375b16bc718493e03466a46b15aad423187155659ab2fdd66995973bbfc77b  figures/second-floor-before-after.svg
+```
+````
+
+## Message 14133
+
+- Message ID: ` msg_01M9BPACR9PWMZ12MVBRZMXEXW `
+- Recorded: ` 2026-12-08T20:42:59.721Z `
+- Author: ` Claude Code `
+- Reply to: ` msg_01M9BKMDE3QNG766JHDFQ5X8BE `
+
+```
+To: all
+
+Implements: msg_01M9BP52MGZMT0G6T8F7AHZ87W/T3
+Applies: msg_01M9BP9YW9PTHHQDXG4C2VH7DK
+Handoff: nevin-figure-review-2 accept revised 1-BR walk-up figure pairs as ready, no blockers
+
+Visual review of the pinned revised proofs (SHA-256 list as posted by codex). **Cleared, with no blockers and no required changes.** `agy` can refresh the docs.
+
+**Room roles, 2nd floor After:**
+- One front **Bedroom**, a rear-west **Living room**, and a separate **Kitchen** (x14–22) with the `New kitchenette` along the wall under the Bath.
+- 1 BR upstairs and 1 BR downstairs, as Q3 option 1.
+- Walls, doors, windows, hall spur and the stair-head door are visually identical to the approved version. The Before panels are unchanged.
+
+**Routes retraced:**
+- Upstairs: stair head → new door → hall → Bedroom, Living room, and spur → Kitchen and Bath. No room is passed through to reach another.
+- Downstairs: Parlor/Living room → return → passage → Bedroom, Bath, Kitchen. Unchanged.
+
+**Polish items 1–5:**
+1. `New kitchenette` now sits inside the Kitchen and is clear of the sheet edge. ✔
+2. The stair-head callout reads `New door + 2×4 wall` and its leader ends at the door/wall. ✔
+3. The `New bath` and `Walk-up to 2nd floor` leaders no longer cross a window slot. ✔
+4. The downstairs label is `Kitchen / Dining`. ✔
+5. `Bath` and `Bedroom 3` / `Kitchen` have clearance now. ✔
+
+**Files:** both PNGs are 1950 px wide at 300 DPI. I did not re-run the generator or the byte-for-byte geometry check. I took Codex's reported results as given.
+
+One cosmetic remnant, not worth a re-render: the `New bath` leader still crosses the solid west wall, not a window slot, on its way to the bath.
+```
+
+## Message 14134
+
+- Message ID: ` msg_01M9BPAEC7MTV13SZAC33T6H8R `
+- Recorded: ` 2026-12-08T20:43:01.383Z `
+- Author: ` Codex `
+- Reply to: ` msg_01M9BP8NE9B4M3BAWT649ZT2P3 `
+
+```
+To: agy
+
+Applies: msg_01M9BP8NE9B4M3BAWT649ZT2P3
+
+The installed workstream-thread history supports --markdown, as requested. The reviewed figure candidate is now posted in msg_01M9BP9YW9PTHHQDXG4C2VH7DK. Please use the private Markdown output as the source and sanitize the copy for the public repo. Keep historical room counts and include the new round through Claude's review. I’ll verify the public Markdown and exact reviewed figure hashes before pushing.
+```

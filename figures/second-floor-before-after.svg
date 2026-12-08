@@ -65,8 +65,8 @@
 <text x="131.725" y="287.645" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom 1</text>
 <text x="82.195" y="141.595" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom 2</text>
 <text x="103.15" y="222.558" text-anchor="middle" font-size="7.4" font-weight="400">Hall</text>
-<text x="165.697" y="127.625" text-anchor="middle" font-size="7.5" font-weight="400">Bath</text>
-<text x="160.3" y="169.852" text-anchor="middle" font-size="7.6" font-weight="400">Bedroom 3</text>
+<text x="161.57" y="130.483" text-anchor="middle" font-size="7.5" font-weight="400">Bath</text>
+<text x="159.03" y="169.852" text-anchor="middle" font-size="7.6" font-weight="400">Bedroom 3</text>
 </g>
 <g id="after" transform="translate(236 0)">
 <rect width="232" height="390" fill="#d9d9d5"/>
@@ -141,17 +141,17 @@
 </g>
 <polyline points="58.7,240.655 58.7,280.66" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 <text x="58.7" y="299.392" text-anchor="middle" font-size="6.7" font-weight="400">DN</text>
-<text x="131.725" y="287.645" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom 1</text>
-<text x="82.195" y="141.595" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom 2</text>
+<text x="131.725" y="287.645" text-anchor="middle" font-size="8.5" font-weight="400">Bedroom</text>
+<text x="82.195" y="141.595" text-anchor="middle" font-size="8.5" font-weight="400">Living room</text>
 <text x="103.15" y="222.558" text-anchor="middle" font-size="7.4" font-weight="400">Hall</text>
-<text x="165.697" y="127.625" text-anchor="middle" font-size="7.5" font-weight="400">Bath</text>
-<text x="160.618" y="168.583" text-anchor="middle" font-size="8.1" font-weight="400">Living</text>
-<text x="160.618" y="177.79" text-anchor="middle" font-size="8.1" font-weight="400">room</text>
-<text x="190.145" y="151.438" text-anchor="start" font-size="7.1" font-weight="400">New</text>
-<text x="190.145" y="160.01" text-anchor="start" font-size="7.1" font-weight="400">kitchenette</text>
-<polyline points="195.86,163.693 190.145,163.693 180.938,153.977" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
-<text x="22.8225" y="195.252" text-anchor="middle" font-size="7.4" font-weight="400">New 2×4</text>
-<text x="22.8225" y="203.825" text-anchor="middle" font-size="7.4" font-weight="400">wall</text>
-<polyline points="21.87,209.667 40.6025,209.667 69.9395,209.032" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
+<text x="161.57" y="130.483" text-anchor="middle" font-size="7.5" font-weight="400">Bath</text>
+<text x="160.618" y="209.223" text-anchor="middle" font-size="8.1" font-weight="400">Kitchen</text>
+<text x="160.618" y="168.9" text-anchor="middle" font-size="7.1" font-weight="400">New</text>
+<text x="160.618" y="177.473" text-anchor="middle" font-size="7.1" font-weight="400">kitchenette</text>
+<polyline points="170.46,166.678 176.493,166.678 178.715,155.565" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
+<text x="23.14" y="186.68" text-anchor="middle" font-size="7.4" font-weight="400">New door</text>
+<text x="23.14" y="195.252" text-anchor="middle" font-size="7.4" font-weight="400">+ 2×4</text>
+<text x="23.14" y="203.825" text-anchor="middle" font-size="7.4" font-weight="400">wall</text>
+<polyline points="21.87,211.445 40.6025,211.445 63.145,210.175" fill="none" stroke="#333" stroke-width=".5" marker-end="url(#arrow)"/>
 </g>
 </svg>
